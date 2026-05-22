@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Órdenes de servicio — Lavandería</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/themes/dark.css" />
+</head>
+<body>
+  <header>
+    <h1>Órdenes de servicio</h1>
+    <p>Lavandería, tintorería y planchado · cortes de caja con pagos: Efectivo, Transferencia, Tarjeta, Garantía, Otro</p>
+  </header>
+  <nav class="tabs" id="tabs"></nav>
+  <main>
+    <section id="panel-clients" class="panel"></section>
+    <section id="panel-services" class="panel"></section>
+    <section id="panel-orders" class="panel"></section>
+    <section id="panel-new-order" class="panel"></section>
+    <section id="panel-order-detail" class="panel"></section>
+    <section id="panel-cuts" class="panel"></section>
+    <section id="panel-lavar" class="panel"></section>
+    <section id="panel-secar" class="panel"></section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/l10n/es.js"></script>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
